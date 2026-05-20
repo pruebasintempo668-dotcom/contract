@@ -1,0 +1,21 @@
+2026/05/19-08:46:31.617 12c0 Recovering log #12
+2026/05/19-08:46:31.632 12c0 Level-0 table #15: started
+2026/05/19-08:46:31.637 12c0 Level-0 table #15: 268885 bytes OK
+2026/05/19-08:46:31.644 12c0 Delete type=0 #12
+2026/05/19-08:46:31.644 12c0 Delete type=3 #10
+2026/05/19-08:47:48.948 4c2c Moved #15 to level-1 268885 bytes OK: files[ 0 1 1 0 0 0 0 ]
+2026/05/19-08:47:48.987 4c2c Compacting 1@1 + 1@2 files
+2026/05/19-08:47:49.002 4c2c Generated table #17@1: 2146 keys, 551182 bytes
+2026/05/19-08:47:49.002 4c2c Compacted 1@1 + 1@2 files => 551182 bytes
+2026/05/19-08:47:49.002 4c2c compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/05/19-08:47:49.002 4c2c Delete type=2 #13
+2026/05/19-08:47:49.002 4c2c Delete type=2 #15
+2026/05/19-15:18:42.535 4c2c Level-0 table #19: started
+2026/05/19-15:18:42.566 4c2c Level-0 table #19: 1069806 bytes OK
+2026/05/19-15:18:42.566 4c2c Delete type=0 #16
+2026/05/19-15:19:06.771 4c2c Compacting 1@1 + 1@2 files
+2026/05/19-15:19:06.785 4c2c Generated table #20@1: 3339 keys, 845717 bytes
+2026/05/19-15:19:06.785 4c2c Compacted 1@1 + 1@2 files => 845717 bytes
+2026/05/19-15:19:06.785 4c2c compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/05/19-15:19:06.785 4c2c Delete type=2 #17
+2026/05/19-15:19:06.785 4c2c Delete type=2 #19
